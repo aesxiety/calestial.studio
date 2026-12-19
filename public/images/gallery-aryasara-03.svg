@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title">
+  <title id="title">Original Balinese wedding illustration three</title>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#102f2b"/>
+      <stop offset="1" stop-color="#28584f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#night)"/>
+  <g fill="#d8c18d">
+    <circle cx="150" cy="180" r="7"/><circle cx="650" cy="220" r="9"/>
+    <circle cx="190" cy="330" r="5"/><circle cx="610" cy="370" r="6"/>
+  </g>
+  <path d="M400 120c190 130 240 290 150 480-90 190-210 190-300 0-90-190-40-350 150-480z" fill="none" stroke="#d8c18d" stroke-width="10" stroke-opacity=".5"/>
+  <path d="M260 1000c20-250 90-380 140-380s120 130 140 380z" fill="#eedda8"/>
+  <circle cx="400" cy="520" r="130" fill="#b86f50"/>
+  <circle cx="400" cy="520" r="82" fill="#173f3a"/>
+  <text x="400" y="900" fill="#173f3a" font-family="Georgia,serif" font-size="42" text-anchor="middle">IKATAN SUCI</text>
+</svg>

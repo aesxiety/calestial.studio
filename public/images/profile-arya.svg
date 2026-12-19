@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-labelledby="title">
+  <title id="title">Portrait illustration for Arya</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d8c18d"/>
+      <stop offset=".48" stop-color="#173f3a"/>
+      <stop offset="1" stop-color="#102f2b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" fill="url(#bg)"/>
+  <g fill="none" stroke="#f4dfaa" stroke-opacity=".32">
+    <circle cx="300" cy="300" r="220"/>
+    <circle cx="300" cy="300" r="170"/>
+    <path d="M80 300h440M300 80v440"/>
+  </g>
+  <path d="M150 760c18-210 110-322 150-322s132 112 150 322z" fill="#f4f0df"/>
+  <ellipse cx="300" cy="350" rx="122" ry="150" fill="#c9a47b"/>
+  <path d="M178 330c12-150 83-226 122-226 52 0 126 78 126 226-50-38-82-98-126-98-44 0-76 60-122 98z" fill="#173f3a"/>
+  <path d="M226 382c46 34 102 34 148 0-16 82-132 82-148 0z" fill="#af6f50" opacity=".45"/>
+  <path d="M240 470c38 22 82 22 120 0" fill="none" stroke="#173f3a" stroke-width="10"/>
+  <circle cx="300" cy="282" r="9" fill="#173f3a"/>
+  <circle cx="360" cy="282" r="9" fill="#173f3a"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title">
+  <title id="title">Original Balinese wedding illustration two</title>
+  <rect width="800" height="1000" fill="#b86f50"/>
+  <g fill="none" stroke="#eedda8" stroke-opacity=".42">
+    <path d="M400 60c180 140 180 300 0 440-180-140-180-300 0-440z" stroke-width="12"/>
+    <path d="M400 500c150 120 150 250 0 370-150-120-150-250 0-370z" stroke-width="12"/>
+  </g>
+  <circle cx="400" cy="470" r="240" fill="#173f3a"/>
+  <circle cx="400" cy="470" r="170" fill="#d8c18d"/>
+  <path d="M230 1000c30-230 110-350 170-350s140 120 170 350z" fill="#f2e7c8"/>
+  <path d="M330 690h140l50 310H280z" fill="#28584f"/>
+  <text x="400" y="920" fill="#d8c18d" font-family="Georgia,serif" font-size="44" text-anchor="middle">BAHAGIA</text>
+</svg>

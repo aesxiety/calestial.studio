@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-labelledby="title">
+  <title id="title">Portrait illustration for Saras</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#eedda8"/>
+      <stop offset=".5" stop-color="#b86f50"/>
+      <stop offset="1" stop-color="#173f3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" fill="url(#bg)"/>
+  <g fill="none" stroke="#fffdf7" stroke-opacity=".28">
+    <path d="M300 50c90 70 90 150 0 220-90-70-90-150 0-220z"/>
+    <path d="M300 220c90 70 90 150 0 220-90-70-90-150 0-220z"/>
+    <circle cx="300" cy="300" r="220"/>
+  </g>
+  <path d="M142 760c24-210 118-322 158-322s134 112 158 322z" fill="#f4f0df"/>
+  <ellipse cx="300" cy="350" rx="122" ry="150" fill="#c9a47b"/>
+  <path d="M178 350c0-174 46-252 122-252 86 0 132 78 122 252-42-58-82-112-122-112-40 0-80 54-122 112z" fill="#173f3a"/>
+  <path d="M210 210c24-42 60-68 90-68 32 0 68 26 90 68-46-22-134-22-180 0z" fill="#d8c18d"/>
+  <circle cx="240" cy="282" r="9" fill="#173f3a"/>
+  <circle cx="360" cy="282" r="9" fill="#173f3a"/>
+  <path d="M240 422c38 28 82 28 120 0" fill="none" stroke="#173f3a" stroke-width="10"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title">
+  <title id="title">Original Balinese wedding illustration four</title>
+  <rect width="800" height="1000" fill="#e9dcc2"/>
+  <g fill="none" stroke="#173f3a" stroke-opacity=".28" stroke-width="6">
+    <circle cx="400" cy="420" r="300"/>
+    <circle cx="400" cy="420" r="230"/>
+    <circle cx="400" cy="420" r="150"/>
+  </g>
+  <path d="M0 730c170-120 280-100 400 20 120-120 230-140 400-20v270H0z" fill="#28584f"/>
+  <path d="M220 1000c20-260 130-390 180-390s160 130 180 390z" fill="#b86f50"/>
+  <path d="M300 760c30-95 60-150 100-150s70 55 100 150z" fill="#f2e7c8"/>
+  <g fill="#d8c18d">
+    <path d="M400 180l24 58 62 5-47 40 14 62-53-34-53 34 14-62-47-40 62-5z"/>
+  </g>
+  <text x="400" y="920" fill="#f2e7c8" font-family="Georgia,serif" font-size="42" text-anchor="middle">SELAMAT DATANG</text>
+</svg>
